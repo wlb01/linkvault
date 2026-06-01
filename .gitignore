@@ -1,0 +1,9 @@
+node_modules
+.env
+__pycache__
+.venv
+dist
+*.pyc
+.Python
+*.egg-info
+.eggs
